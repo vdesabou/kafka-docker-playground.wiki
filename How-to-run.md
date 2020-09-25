@@ -12,12 +12,12 @@ If you want to run it on EC2 instance, you can use the AWS CloudFormation templa
 
 ### Default Confluent Platform version
 
-ℹ️ By default Confluent Platform version 5.5.1 is used, but you can test with another version (greater or equal to 5.0.0) simply by exporting `TAG` environment variable:
+ℹ️ By default Confluent Platform version 6.6.0 is used, but you can test with another version (greater or equal to 5.0.0) simply by exporting `TAG` environment variable:
 
 Example:
 
 ```bash
-export TAG=5.3.2
+export TAG=5.5.1
 ```
 
 ### Default Connector version
